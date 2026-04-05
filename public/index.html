@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustLegal - Expert Legal Services | 15+ Years Experience | Pune</title>
+    <meta name="description" content="Certified legal advocates with 15+ years experience. 100% refund guarantee. Property, corporate, and all legal services in Pune.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1a237e;
+            --primary-dark: #0d153a;
+            --primary-light: #534bae;
+            --secondary: #d4af37;
+            --secondary-dark: #b8941f;
+            --accent: #00bcd4;
+            --light: #f8f9fa;
+            --dark: #1a1a2e;
+            --gray: #6c757d;
+            --success: #28a745;
+            --danger: #dc3545;
+            --shadow: 0 10px 40px rgba(0,0,0,0.08);
+            --shadow-lg: 0 20px 60px rgba(0,0,0,0.12);
+            --radius: 16px;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.7; color: #333; background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%); overflow-x: hidden; }
+        h1,h2,h3,h4,h5,h6 { font-family: 'Playfair Display', serif; font-weight: 700; line-height: 1.3; color: var(--dark); }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 20px; }
+        .section { padding: 100px 0; }
+        .section-header { text-align: center; margin-bottom: 70px; }
+        .section-title { font-size: 3.2rem; margin-bottom: 20px; position: relative; display: inline-block; }
+        .section-title::after { content: ''; position: absolute; width: 80px; height: 4px; background: var(--secondary); bottom: -15px; left: 50%; transform: translateX(-50%); border-radius: 2px; }
+        .section-subtitle { font-size: 1.2rem; color: var(--gray); max-width: 700px; margin: 30px auto 0; }
+
+        /* Header */
+        .header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); box-shadow: 0 5px 30px rgba(0,0,0,0.08); transition: var(--transition); }
+        .header.scrolled { padding: 10px 0; }
+        .header-content { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; }
+        .logo { display: flex; align-items: center; gap: 15px; text-decoration: none; }
+        .logo-icon { width: 65px; height: 65px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 28px; box-shadow: var(--shadow); }
+        .logo-text h1 { font-size: 1.8rem; color: var(--primary-dark); margin-bottom: 5px; }
+        .logo-text p { font-size: 0.9rem; color: var(--gray); font-weight: 500; }
+        .nav-links { display: flex; gap: 40px; align-items: center; }
+        .nav-link { color: var(--dark); text-decoration: none; font-weight: 600; font-size: 1rem; position: relative; transition: var(--transition); }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 3px; background: var(--secondary); bottom: -5px; left: 0; transition: var(--transition); border-radius: 2px; }
+        .nav-link:hover { color: var(--primary); }
+        .nav-link:hover::after { width: 100%; }
+        .nav-cta { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; padding: 12px 30px; border-radius: 50px; font-weight: 600; text-decoration: none; box-shadow: 0 10px 30px rgba(26,35,126,0.3); transition: var(--transition); }
+        .nav-cta:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(26,35,126,0.4); }
+
+        /* Hero */
+        .hero { padding: 180px 0 120px; background: linear-gradient(135deg, rgba(26,35,126,0.95) 0%, rgba(13,21,58,0.95) 100%); color: white; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.03" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom; background-size: cover; }
+        .hero-content { position: relative; z-index: 1; max-width: 800px; text-align: center; margin: 0 auto; }
+        .hero-title { font-size: 4rem; margin-bottom: 25px; color: white; line-height: 1.2; }
+        .hero-subtitle { font-size: 1.4rem; margin-bottom: 40px; color: rgba(255,255,255,0.9); font-weight: 400; }
+        .hero-stats { display: flex; justify-content: center; gap: 50px; margin-top: 60px; flex-wrap: wrap; }
+        .hero-stat { text-align: center; }
+        .hero-stat-number { font-size: 3.2rem; font-weight: 800; color: var(--secondary); display: block; line-height: 1; }
+        .hero-stat-label { font-size: 1rem; color: rgba(255,255,255,0.8); margin-top: 10px; text-transform: uppercase; letter-spacing: 1px; font-weight: 500; }
+
+        /* Buttons */
+        .btn { display: inline-flex; align-items: center; gap: 12px; padding: 18px 45px; border-radius: 50px; font-weight: 600; font-size: 1.1rem; text-decoration: none; border: none; cursor: pointer; transition: var(--transition); position: relative; overflow: hidden; font-family: 'Poppins', sans-serif; }
+        .btn::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); transition: 0.6s; }
+        .btn:hover::before { left: 100%; }
+        .btn-primary { background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-dark) 100%); color: white; box-shadow: 0 15px 40px rgba(212,175,55,0.4); }
+        .btn-primary:hover { transform: translateY(-5px); box-shadow: 0 20px 50px rgba(212,175,55,0.5); }
+        .btn-secondary { background: transparent; color: white; border: 2px solid rgba(255,255,255,0.3); }
+        .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: white; transform: translateY(-5px); }
+
+        /* Features */
+        .features { background: white; position: relative; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; margin-top: 50px; }
+        .feature-card { background: white; padding: 50px 40px; border-radius: var(--radius); box-shadow: var(--shadow); transition: var(--transition); text-align: center; position: relative; overflow: hidden; z-index: 1; }
+        .feature-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 5px; background: linear-gradient(90deg, var(--primary), var(--accent)); z-index: 2; }
+        .feature-card:hover { transform: translateY(-15px); box-shadow: var(--shadow-lg); }
+        .feature-icon { width: 90px; height: 90px; background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; color: white; font-size: 36px; box-shadow: 0 15px 30px rgba(83,75,174,0.3); }
+        .feature-card h3 { font-size: 1.8rem; margin-bottom: 20px; }
+        .feature-card p { color: var(--gray); margin-bottom: 25px; }
+        .feature-badge { display: inline-block; padding: 8px 20px; background: linear-gradient(135deg, #e8f5e9, #c8e6c9); color: var(--success); border-radius: 50px; font-weight: 600; font-size: 0.9rem; }
+
+        /* Packages */
+        .packages { background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); }
+        .packages-tabs { display: flex; justify-content: center; gap: 15px; margin-bottom: 60px; flex-wrap: wrap; }
+        .tab-btn { padding: 15px 35px; background: white; border: 2px solid #e0e0e0; border-radius: 50px; font-weight: 600; color: var(--dark); cursor: pointer; transition: var(--transition); font-family: 'Poppins', sans-serif; font-size: 1rem; }
+        .tab-btn.active { background: var(--primary); color: white; border-color: var(--primary); box-shadow: 0 10px 30px rgba(26,35,126,0.3); }
+        .packages-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; }
+        .package-card { background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition); position: relative; }
+        .package-card.featured { border: 3px solid var(--secondary); transform: scale(1.05); }
+        .package-card.featured::before { content: 'POPULAR CHOICE'; position: absolute; top: 20px; right: -35px; background: var(--secondary); color: white; padding: 8px 40px; font-size: 0.8rem; font-weight: 700; transform: rotate(45deg); z-index: 2; letter-spacing: 1px; }
+        .package-card:hover { transform: translateY(-15px); box-shadow: var(--shadow-lg); }
+        .package-card.featured:hover { transform: translateY(-15px) scale(1.05); }
+        .package-header { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; padding: 40px; text-align: center; }
+        .package-header h3 { font-size: 1.8rem; margin-bottom: 15px; color: white; }
+        .package-price { font-size: 3.5rem; font-weight: 800; color: var(--secondary); display: block; line-height: 1; }
+        .package-price span { font-size: 1.2rem; color: rgba(255,255,255,0.8); font-weight: 400; }
+        .package-body { padding: 40px; }
+        .package-features { list-style: none; margin-bottom: 40px; }
+        .package-features li { padding: 15px 0; border-bottom: 1px solid #f0f0f0; display: flex; align-items: center; gap: 15px; }
+        .package-features li:last-child { border-bottom: none; }
+        .package-features i { color: var(--success); font-size: 1.2rem; flex-shrink: 0; }
+        .package-btn { width: 100%; padding: 18px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; border: none; border-radius: 12px; font-size: 1.1rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 12px; transition: var(--transition); font-family: 'Poppins', sans-serif; }
+        .package-btn:hover { background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%); transform: translateY(-3px); box-shadow: 0 15px 40px rgba(26,35,126,0.4); }
+        .package-card.featured .package-btn { background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-dark) 100%); }
+
+        /* Services */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; }
+        .service-card { background: white; padding: 40px; border-radius: var(--radius); box-shadow: var(--shadow); transition: var(--transition); position: relative; overflow: hidden; }
+        .service-card::before { content: ''; position: absolute; top: 0; left: 0; width: 5px; height: 0; background: linear-gradient(to bottom, var(--primary), var(--accent)); transition: var(--transition); }
+        .service-card:hover::before { height: 100%; }
+        .service-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-lg); }
+        .service-icon { width: 70px; height: 70px; background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 28px; margin-bottom: 25px; box-shadow: 0 10px 30px rgba(83,75,174,0.3); }
+        .service-card h3 { font-size: 1.5rem; margin-bottom: 15px; }
+        .service-card p { color: var(--gray); margin-bottom: 25px; }
+        .service-link { display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 600; transition: var(--transition); cursor: pointer; background: none; border: none; font-family: 'Poppins', sans-serif; font-size: 1rem; }
+        .service-link:hover { color: var(--secondary); gap: 12px; }
+
+        /* Lawyers Section */
+        .lawyers-section { background: white; }
+        .lawyers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; }
+        .lawyer-card { background: white; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; transition: var(--transition); border: 1px solid #f0f0f0; }
+        .lawyer-card:hover { transform: translateY(-12px); box-shadow: var(--shadow-lg); }
+        .lawyer-card-top { padding: 35px 30px 25px; }
+        .lawyer-avatar-wrap { width: 90px; height: 90px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-light), var(--primary)); display: flex; align-items: center; justify-content: center; color: white; font-size: 36px; font-family: 'Playfair Display', serif; font-weight: 700; margin: 0 auto 20px; box-shadow: 0 10px 30px rgba(26,35,126,0.25); }
+        .lawyer-name { font-size: 1.4rem; text-align: center; margin-bottom: 5px; }
+        .lawyer-title { text-align: center; color: var(--gray); font-size: 0.9rem; margin-bottom: 4px; }
+        .lawyer-loc { text-align: center; color: var(--gray); font-size: 0.85rem; margin-bottom: 15px; }
+        .lawyer-stars { display: flex; justify-content: center; align-items: center; gap: 6px; margin-bottom: 12px; }
+        .star-filled { color: #f59e0b; font-size: 18px; }
+        .star-empty { color: #d1d5db; font-size: 18px; }
+        .lawyer-rating-num { font-weight: 700; font-size: 1rem; }
+        .lawyer-rating-cnt { color: var(--gray); font-size: 0.85rem; }
+        .lawyer-badges-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 15px; }
+        .lawyer-badge-pill { background: linear-gradient(135deg, #fef3c7, #fde68a); color: #92400e; font-size: 0.75rem; font-weight: 600; padding: 4px 12px; border-radius: 50px; }
+        .lawyer-bio-text { color: var(--gray); font-size: 0.9rem; text-align: center; line-height: 1.6; }
+        .lawyer-card-bottom { border-top: 1px solid #f0f0f0; padding: 18px 30px; display: flex; align-items: center; justify-content: space-between; background: #fafafa; }
+        .lawyer-from { font-size: 0.8rem; color: var(--gray); }
+        .lawyer-from strong { display: block; font-size: 1.1rem; color: var(--dark); }
+        .btn-view-lawyer { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border: none; border-radius: 50px; padding: 10px 22px; font-weight: 600; font-size: 0.9rem; cursor: pointer; transition: var(--transition); font-family: 'Poppins', sans-serif; }
+        .btn-view-lawyer:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(26,35,126,0.4); }
+
+        /* Testimonials */
+        .testimonials { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; }
+        .testimonials .section-title, .testimonials .section-subtitle { color: white; }
+        .testimonials .section-title::after { background: var(--secondary); }
+        .testimonials-slider { max-width: 1000px; margin: 0 auto; }
+        .testimonial-card { background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: var(--radius); padding: 50px; text-align: center; margin: 20px; border: 1px solid rgba(255,255,255,0.1); }
+        .testimonial-text { font-size: 1.2rem; font-style: italic; margin-bottom: 30px; line-height: 1.8; }
+        .testimonial-author { display: flex; align-items: center; justify-content: center; gap: 20px; }
+        .author-avatar { width: 70px; height: 70px; border-radius: 50%; border: 3px solid var(--secondary); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+        .author-info h4 { color: white; margin-bottom: 5px; }
+        .author-info p { color: rgba(255,255,255,0.8); font-size: 0.9rem; }
+
+        /* Contact */
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .contact-info { display: grid; gap: 30px; }
+        .contact-item { display: flex; align-items: center; gap: 20px; padding: 30px; background: white; border-radius: var(--radius); box-shadow: var(--shadow); transition: var(--transition); }
+        .contact-item:hover { transform: translateY(-10px); box-shadow: var(--shadow-lg); }
+        .contact-icon { width: 70px; height: 70px; background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 28px; flex-shrink: 0; }
+        .contact-details h3 { font-size: 1.3rem; margin-bottom: 8px; }
+        .contact-details a { color: var(--dark); text-decoration: none; transition: var(--transition); display: block; margin-bottom: 5px; }
+        .contact-details a:hover { color: var(--primary); }
+        .contact-form { background: white; padding: 50px; border-radius: var(--radius); box-shadow: var(--shadow); }
+        .form-group { margin-bottom: 25px; }
+        .form-group label { display: block; margin-bottom: 10px; font-weight: 600; color: var(--dark); }
+        .form-control { width: 100%; padding: 16px 20px; border: 2px solid #e0e0e0; border-radius: 12px; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: var(--transition); }
+        .form-control:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(26,35,126,0.1); }
+        textarea.form-control { min-height: 150px; resize: vertical; }
+
+        /* Footer */
+        .footer { background: var(--dark); color: white; padding: 80px 0 30px; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 50px; margin-bottom: 60px; }
+        .footer-logo h3 { font-size: 1.8rem; color: white; margin-bottom: 20px; }
+        .footer-logo p { color: rgba(255,255,255,0.7); margin-bottom: 25px; }
+        .social-links { display: flex; gap: 15px; }
+        .social-link { width: 45px; height: 45px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: var(--transition); }
+        .social-link:hover { background: var(--primary); transform: translateY(-5px); }
+        .footer-links h4 { color: white; font-size: 1.3rem; margin-bottom: 25px; position: relative; padding-bottom: 10px; }
+        .footer-links h4::after { content: ''; position: absolute; width: 40px; height: 3px; background: var(--secondary); bottom: 0; left: 0; border-radius: 2px; }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin-bottom: 15px; }
+        .footer-links a { color: rgba(255,255,255,0.7); text-decoration: none; transition: var(--transition); display: inline-flex; align-items: center; gap: 10px; }
+        .footer-links a:hover { color: var(--secondary); padding-left: 5px; }
+        .footer-bottom { text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+
+        /* WhatsApp Float */
+        .whatsapp-float { position: fixed; width: 70px; height: 70px; bottom: 30px; right: 30px; background: linear-gradient(135deg, #25d366 0%, #128c7e 100%); color: white; border-radius: 50%; box-shadow: 0 15px 40px rgba(37,211,102,0.5); z-index: 999; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: var(--transition); }
+        .whatsapp-float:hover { transform: scale(1.1) rotate(10deg); box-shadow: 0 20px 50px rgba(37,211,102,0.6); }
+        .whatsapp-float i { font-size: 34px; }
+
+        /* Lawyer Modal */
+        .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+        .modal-overlay.open { opacity: 1; pointer-events: all; }
+        .modal-box { background: white; border-radius: var(--radius); max-width: 680px; width: 100%; max-height: 90vh; overflow-y: auto; box-shadow: 0 30px 80px rgba(0,0,0,0.25); transform: scale(0.96); transition: transform 0.25s; }
+        .modal-overlay.open .modal-box { transform: scale(1); }
+        .modal-head { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; padding: 28px 30px 20px; display: flex; justify-content: space-between; align-items: flex-start; position: sticky; top: 0; z-index: 1; }
+        .modal-head-info { display: flex; gap: 16px; align-items: center; }
+        .modal-head-avatar { width: 70px; height: 70px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 28px; font-family: 'Playfair Display', serif; font-weight: 700; flex-shrink: 0; border: 3px solid var(--secondary); }
+        .modal-head-name { font-size: 1.4rem; color: white; margin-bottom: 4px; }
+        .modal-head-sub { font-size: 0.85rem; color: rgba(255,255,255,0.8); margin-bottom: 8px; }
+        .modal-head-stars { display: flex; align-items: center; gap: 6px; }
+        .modal-close-btn { width: 36px; height: 36px; background: rgba(255,255,255,0.15); border: none; border-radius: 50%; color: white; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .modal-body { padding: 28px 30px 30px; }
+        .modal-bio { color: var(--gray); font-size: 0.95rem; line-height: 1.7; margin-bottom: 25px; }
+        .pkg-section-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 15px; color: var(--dark); }
+        .pkg-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px; }
+        .pkg-item { border: 2px solid #e0e0e0; border-radius: 12px; padding: 16px 18px; cursor: pointer; transition: var(--transition); }
+        .pkg-item:hover { border-color: var(--primary); background: #f0f4ff; }
+        .pkg-item.selected { border-color: var(--secondary); background: #fffbeb; }
+        .pkg-item-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+        .pkg-item-name { font-weight: 700; font-size: 1rem; color: var(--dark); }
+        .pkg-item-price { font-weight: 800; font-size: 1.1rem; color: var(--primary); }
+        .pkg-item-desc { font-size: 0.85rem; color: var(--gray); margin-bottom: 8px; }
+        .pkg-item-feats { list-style: none; font-size: 0.82rem; color: var(--gray); display: flex; flex-wrap: wrap; gap: 4px 14px; }
+        .pkg-item-feats li::before { content: '✓ '; color: var(--success); font-weight: 700; }
+        .btn-buy-now { width: 100%; padding: 18px; background: linear-gradient(135deg, var(--secondary), var(--secondary-dark)); color: white; border: none; border-radius: 12px; font-size: 1.1rem; font-weight: 700; cursor: pointer; font-family: 'Poppins', sans-serif; display: flex; align-items: center; justify-content: center; gap: 12px; transition: var(--transition); }
+        .btn-buy-now:hover:not(:disabled) { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(212,175,55,0.5); }
+        .btn-buy-now:disabled { opacity: 0.5; cursor: not-allowed; }
+
+        /* Reviews in modal */
+        .modal-reviews { margin-top: 28px; }
+        .review-item { background: #f8f9fa; border-radius: 12px; padding: 18px; margin-bottom: 12px; }
+        .review-item-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+        .review-item-name { font-weight: 700; font-size: 0.95rem; display: flex; align-items: center; gap: 8px; }
+        .verified-badge { font-size: 0.72rem; background: #dcfce7; color: #16a34a; padding: 2px 8px; border-radius: 50px; font-weight: 600; }
+        .review-item-pkg { font-size: 0.8rem; color: var(--primary); margin-bottom: 6px; }
+        .review-item-text { font-size: 0.9rem; color: var(--gray); line-height: 1.6; }
+        .review-stars-sm { display: flex; gap: 2px; font-size: 13px; }
+        .btn-write-review { margin-top: 10px; border: 2px dashed var(--primary); border-radius: 50px; padding: 10px 20px; background: transparent; color: var(--primary); font-weight: 600; font-size: 0.9rem; cursor: pointer; width: 100%; font-family: 'Poppins', sans-serif; }
+        .review-form-box { margin-top: 15px; background: #f8f9fa; border-radius: 12px; padding: 20px; }
+        .star-input { display: flex; gap: 8px; margin-bottom: 12px; }
+        .star-input button { background: none; border: none; font-size: 28px; cursor: pointer; color: #d1d5db; transition: color 0.15s; }
+        .star-input button.lit { color: #f59e0b; }
+
+        /* Pay Modal */
+        .pay-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 3000; display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+        .pay-overlay.open { opacity: 1; pointer-events: all; }
+        .pay-box { background: white; border-radius: var(--radius); max-width: 400px; width: 100%; padding: 40px 35px; text-align: center; box-shadow: 0 30px 80px rgba(0,0,0,0.25); transform: scale(0.96); transition: transform 0.2s; }
+        .pay-overlay.open .pay-box { transform: scale(1); }
+        .pay-icon { font-size: 50px; margin-bottom: 15px; }
+        .pay-title { font-size: 1.6rem; margin-bottom: 8px; }
+        .pay-desc { color: var(--gray); font-size: 0.95rem; margin-bottom: 10px; }
+        .pay-amount { font-size: 2.4rem; font-weight: 800; color: var(--primary); margin-bottom: 25px; }
+        .pay-amount sub { font-size: 1rem; color: var(--gray); font-weight: 400; }
+        .btn-razorpay { width: 100%; padding: 18px; background: linear-gradient(135deg, #528ff5, #2563eb); color: white; border: none; border-radius: 12px; font-size: 1.1rem; font-weight: 700; cursor: pointer; font-family: 'Poppins', sans-serif; margin-bottom: 12px; transition: var(--transition); display: flex; align-items: center; justify-content: center; gap: 10px; }
+        .btn-razorpay:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(37,99,235,0.4); }
+        .btn-cancel-pay { width: 100%; padding: 14px; border: 2px solid #e0e0e0; border-radius: 12px; background: transparent; color: var(--gray); font-size: 1rem; cursor: pointer; font-family: 'Poppins', sans-serif; }
+        .pay-secure-note { font-size: 0.78rem; color: var(--gray); margin-top: 12px; }
+
+        /* Toast */
+        .toast-msg { position: fixed; bottom: 110px; right: 30px; background: var(--dark); color: white; padding: 14px 24px; border-radius: 12px; font-size: 0.95rem; z-index: 9999; transform: translateY(20px); opacity: 0; pointer-events: none; transition: all 0.3s; max-width: 320px; box-shadow: var(--shadow-lg); }
+        .toast-msg.show { transform: translateY(0); opacity: 1; }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-title { font-size: 3rem; }
+            .section-title { font-size: 2.5rem; }
+            .nav-links { gap: 25px; }
+        }
+        @media (max-width: 768px) {
+            .header-content { flex-direction: column; gap: 20px; padding: 20px 0; }
+            .nav-links { flex-wrap: wrap; justify-content: center; gap: 20px; }
+            .hero { padding: 150px 0 80px; }
+            .hero-title { font-size: 2.5rem; }
+            .section { padding: 70px 0; }
+            .package-card.featured { transform: none; }
+            .package-card.featured:hover { transform: translateY(-15px); }
+            .contact-form { padding: 30px 20px; }
+        }
+        @media (max-width: 576px) {
+            .hero-title { font-size: 2rem; }
+            .hero-subtitle { font-size: 1.1rem; }
+            .btn { padding: 15px 30px; font-size: 1rem; }
+            .section-title { font-size: 2rem; }
+            .features-grid, .packages-grid, .services-grid, .lawyers-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <div class="logo-icon"><i class="fas fa-balance-scale"></i></div>
+                    <div class="logo-text">
+                        <h1>JustLegal</h1>
+                        <p>Your Trusted Legal Partner</p>
+                    </div>
+                </a>
+                <div class="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#packages" class="nav-link">Packages</a>
+                    <a href="#lawyers" class="nav-link">Advocates</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#testimonials" class="nav-link">Testimonials</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="tel:+918805230223" class="nav-cta"><i class="fas fa-phone-alt"></i> Call Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Expert Legal Solutions You Can Trust</h1>
+                <p class="hero-subtitle">Senior certified advocates with 15+ years of experience. 100% refund guaranteed on all our services. Your legal partner for property, corporate, and all legal matters.</p>
+                <div style="display:flex;gap:20px;justify-content:center;margin-bottom:50px;flex-wrap:wrap;">
+                    <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Free Consultation</a>
+                    <a href="tel:+918805230223" class="btn btn-secondary"><i class="fas fa-phone-alt"></i> Call +91 88052 30223</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat"><span class="hero-stat-number">15+</span><span class="hero-stat-label">Years Experience</span></div>
+                    <div class="hero-stat"><span class="hero-stat-number">500+</span><span class="hero-stat-label">Happy Clients</span></div>
+                    <div class="hero-stat"><span class="hero-stat-number">1000+</span><span class="hero-stat-label">Cases Solved</span></div>
+                    <div class="hero-stat"><span class="hero-stat-number">100%</span><span class="hero-stat-label">Refund Guarantee</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="section packages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Premium Legal Packages</h2>
+                <p class="section-subtitle">Choose from our carefully designed packages for comprehensive legal solutions</p>
+            </div>
+            <div class="packages-tabs">
+                <button class="tab-btn active" data-tab="property">Property</button>
+                <button class="tab-btn" data-tab="corporate">Corporate</button>
+                <button class="tab-btn" data-tab="general">General</button>
+                <button class="tab-btn" data-tab="special">Special</button>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card featured">
+                    <div class="package-header">
+                        <br><br>
+                        <h3>Complete Buyer Assist</h3>
+                        <p>Most Popular Package</p>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li><i class="fas fa-check-circle"></i> Title Search Report</li>
+                            <li><i class="fas fa-check-circle"></i> Property Documents Scrutiny</li>
+                            <li><i class="fas fa-check-circle"></i> Government Approvals Scrutiny</li>
+                            <li><i class="fas fa-check-circle"></i> Sale Agreement Drafting</li>
+                            <li><i class="fas fa-check-circle"></i> Sale Deed Drafting</li>
+                            <li><i class="fas fa-check-circle"></i> Assistance at SRO Office</li>
+                            <li><i class="fas fa-check-circle"></i> 3 Months Legal Support</li>
+                        </ul>
+                        <button class="package-btn" onclick="openPayModal('Complete Buyer Assist Package', 14999)">
+                            <i class="fas fa-lock"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Registration Package</h3>
+                        <p>For Property Registration</p>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li><i class="fas fa-check-circle"></i> Sale Agreement Drafting</li>
+                            <li><i class="fas fa-check-circle"></i> Sale Deed Drafting</li>
+                            <li><i class="fas fa-check-circle"></i> Full Assistance at SRO</li>
+                            <li><i class="fas fa-check-circle"></i> Stamp Duty Guidance</li>
+                            <li><i class="fas fa-check-circle"></i> Registration Process Help</li>
+                            <li><i class="fas fa-check-circle"></i> 1 Month Legal Support</li>
+                        </ul>
+                        <button class="package-btn" onclick="openPayModal('Registration Package', 7999)">
+                            <i class="fas fa-lock"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Due Diligence Package</h3>
+                        <p>Property Verification</p>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li><i class="fas fa-check-circle"></i> Title Search Report</li>
+                            <li><i class="fas fa-check-circle"></i> Property Documents Scrutiny</li>
+                            <li><i class="fas fa-check-circle"></i> Government Approvals Scrutiny</li>
+                            <li><i class="fas fa-check-circle"></i> Legal Opinion Report</li>
+                            <li><i class="fas fa-check-circle"></i> Risk Assessment</li>
+                            <li><i class="fas fa-check-circle"></i> 15 Days Support</li>
+                        </ul>
+                        <button class="package-btn" onclick="openPayModal('Due Diligence Package', 4999)">
+                            <i class="fas fa-lock"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services" style="background:white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Individual Legal Services</h2>
+                <p class="section-subtitle">Professional legal services tailored to your specific needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3>Sale Agreement Draft</h3>
+                    <p>Professional drafting of legally binding sale agreements with proper clauses and protections.</p>
+                    <button class="service-link" onclick="sendWhatsApp('Sale Agreement Draft Service')">Get Service <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-trademark"></i></div>
+                    <h3>Trademark Registration</h3>
+                    <p>Complete trademark registration process including search, filing, and follow-up.</p>
+                    <button class="service-link" onclick="sendWhatsApp('Trademark Registration Service')">Get Service <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-landmark"></i></div>
+                    <h3>SRO Assistance</h3>
+                    <p>Complete assistance at Sub Registrar Office for all property registration needs.</p>
+                    <button class="service-link" onclick="sendWhatsApp('SRO Assistance Service')">Get Service <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-file-signature"></i></div>
+                    <h3>Discharge Deed</h3>
+                    <p>Preparation and registration of discharge deeds for loan closure and property transfers.</p>
+                    <button class="service-link" onclick="sendWhatsApp('Discharge Deed Service')">Get Service <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-user-md"></i></div>
+                    <h3>Physical Consultation</h3>
+                    <p>In-person consultation with senior advocates for complex legal matters and case analysis.</p>
+                    <button class="service-link" onclick="sendWhatsApp('Physical Consultation Service')">Get Service <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Tri-Party Agreement Review</h3>
+                    <p>Expert legal review and suggestions for tri-party agreements between buyer, seller & builder.</p>
+                    <button class="service-link" onclick="sendWhatsApp('Tri-Party Agreement Review Service')">Get Service <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advocates Section -->
+    <section id="lawyers" class="section lawyers-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Our Advocates</h2>
+                <p class="section-subtitle">Experienced property lawyers with verified client ratings and reviews</p>
+            </div>
+            <div class="lawyers-grid" id="lawyers-grid">
+                <!-- Loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client Testimonials</h2>
+                <p class="section-subtitle">See what our clients say about our legal services</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"JustLegal helped me with my property purchase. Their complete buyer assist package was worth every penny. The team handled everything from document verification to registration. 100% recommended!"</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user-circle" style="font-size:70px;color:#ccc;"></i></div>
+                        <div class="author-info"><h4>Rajesh Kumar</h4><p>Property Buyer, Pune</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact" style="background:linear-gradient(135deg,#f8f9fa,#e9ecef);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Our Legal Team</h2>
+                <p class="section-subtitle">Get in touch for a free legal consultation</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-details">
+                            <h3>Call Us</h3>
+                            <a href="tel:+918805230223">+91 88052 30223</a>
+                            <p>Available 24/7 for urgent matters</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h3>Email Us</h3>
+                            <a href="mailto:info@justlegal.in">info@justlegal.in</a>
+                            <p>Response within 2 hours</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h3>Visit Us</h3>
+                            <p>Office No. 12, Legal Complex</p>
+                            <p>Pune, Maharashtra - 411001</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Required *</label>
+                            <select id="service" class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="Property Legal Services">Property Legal Services</option>
+                                <option value="Corporate Legal Services">Corporate Legal Services</option>
+                                <option value="Trademark Registration">Trademark Registration</option>
+                                <option value="Legal Consultation">Legal Consultation</option>
+                                <option value="Other Legal Matter">Other Legal Matter</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Legal Requirement *</label>
+                            <textarea id="message" class="form-control" placeholder="Describe your legal requirement..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;">
+                            <i class="fab fa-whatsapp"></i> Send via WhatsApp
+                        </button>
+                        <p style="text-align:center;margin-top:12px;font-size:0.82rem;color:var(--gray);">Your enquiry will be sent directly to our WhatsApp. We respond within 30 minutes.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="section features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose JustLegal?</h2>
+                <p class="section-subtitle">We combine legal expertise with modern technology to provide you with the best legal services</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>Certified Legal Experts</h3>
+                    <p>Senior advocates with 15+ years of courtroom experience and specialized legal knowledge.</p>
+                    <div class="feature-badge">BAR Council Certified</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-home"></i></div>
+                    <h3>Doorstep Assistance</h3>
+                    <p>Our legal experts visit you for documentation and consultations. No need to visit offices.</p>
+                    <div class="feature-badge">Free Home Visits</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>100% Refund Guarantee</h3>
+                    <p>If you're not satisfied with our services, we offer a complete 100% money-back guarantee.</p>
+                    <div class="feature-badge">Risk-Free Service</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Fast & Efficient</h3>
+                    <p>We complete legal processes 2x faster than industry average with our streamlined approach.</p>
+                    <div class="feature-badge">Quick Processing</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-rupee-sign"></i></div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden charges. Fixed packages with clear deliverables and no surprise costs.</p>
+                    <div class="feature-badge">No Hidden Fees</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock legal assistance via call, WhatsApp, and email for urgent matters.</p>
+                    <div class="feature-badge">Always Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>JustLegal</h3>
+                    <p>Your trusted legal partner with 15+ years of experience. Certified advocates providing comprehensive legal solutions with 100% satisfaction guarantee.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/918805230223" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#packages"><i class="fas fa-chevron-right"></i> Packages</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal Services</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Property Law</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Corporate Law</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Trademark Registration</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Legal Documentation</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Court Case Assistance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><a href="tel:+918805230223"><i class="fas fa-phone-alt"></i> +91 88052 30223</a></li>
+                        <li><a href="mailto:info@justlegal.in"><i class="fas fa-envelope"></i> info@justlegal.in</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Pune, Maharashtra</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> Mon-Sat: 9AM-8PM</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> Sunday: Emergency Only</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 JustLegal. All rights reserved. | BAR Council Certified | ISO 9001:2015 Certified</p>
+                <p style="margin-top:10px;font-size:0.8rem;">Disclaimer: We are not liable for any legal consequences. Please consult our advocates for specific legal advice.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <div class="whatsapp-float" onclick="sendWhatsApp('General Inquiry from Website')">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- Lawyer Detail Modal -->
+    <div class="modal-overlay" id="lawyerModal">
+        <div class="modal-box">
+            <div class="modal-head">
+                <div class="modal-head-info">
+                    <div class="modal-head-avatar" id="mAvatar">A</div>
+                    <div>
+                        <div class="modal-head-name" id="mName"></div>
+                        <div class="modal-head-sub" id="mSub"></div>
+                        <div class="modal-head-stars" id="mStars"></div>
+                    </div>
+                </div>
+                <button class="modal-close-btn" onclick="closeLawyerModal()">✕</button>
+            </div>
+            <div class="modal-body">
+                <p class="modal-bio" id="mBio"></p>
+                <div class="pkg-section-title">Select a Package to Book</div>
+                <div class="pkg-list" id="mPkgs"></div>
+                <button class="btn-buy-now" id="btnBuyNow" onclick="onBuyNow()" disabled>
+                    <i class="fas fa-lock"></i> Buy Now — Select a Package First
+                </button>
+                <div class="modal-reviews" id="mReviews"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="pay-overlay" id="payOverlay">
+        <div class="pay-box">
+            <div class="pay-icon">🔐</div>
+            <h2 class="pay-title">Secure Payment</h2>
+            <p class="pay-desc" id="payDesc">Complete your payment to proceed.</p>
+            <div class="pay-amount" id="payAmount">₹4,999</div>
+            <button class="btn-razorpay" onclick="goToRazorpay()">
+                <i class="fas fa-credit-card"></i> Pay with Razorpay
+            </button>
+            <button class="btn-cancel-pay" onclick="closePayOverlay()">Cancel</button>
+            <p class="pay-secure-note">🔒 Secured by Razorpay · 256-bit SSL encryption</p>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-msg" id="toastMsg"></div>
+
+    <script>
+        const WA_NUMBER = '918805230223';
+        const RAZORPAY_LINK = 'https://rzp.io/rzp/pALyucv';
+
+        let currentLawyer = null;
+        let selectedPkg = null;
+        let reviewRating = 0;
+
+        // ── Utilities ────────────────────────────────────────────────────────
+        function sendWhatsApp(service, customMsg) {
+            const msg = customMsg || `Hello JustLegal Team,\n\nI am interested in: ${service}\n\nPlease provide more details and schedule a consultation.\n\nThank you!`;
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        function toast(msg, ms = 3500) {
+            const el = document.getElementById('toastMsg');
+            el.textContent = msg;
+            el.classList.add('show');
+            setTimeout(() => el.classList.remove('show'), ms);
+        }
+
+        function fmtPrice(n) {
+            return '₹' + Number(n).toLocaleString('en-IN');
+        }
+
+        function renderStars(rating, size = 16) {
+            let html = '';
+            for (let i = 1; i <= 5; i++) {
+                html += `<span class="${i <= Math.round(rating) ? 'star-filled' : 'star-empty'}" style="font-size:${size}px;">★</span>`;
+            }
+            return html;
+        }
+
+        function timeAgo(d) {
+            const s = (Date.now() - new Date(d)) / 1000;
+            if (s < 3600) return Math.floor(s/60) + 'm ago';
+            if (s < 86400) return Math.floor(s/3600) + 'h ago';
+            if (s < 2592000) return Math.floor(s/86400) + 'd ago';
+            return new Date(d).toLocaleDateString('en-IN', {month:'short', year:'numeric'});
+        }
+
+        // ── Header scroll ─────────────────────────────────────────────────────
+        window.addEventListener('scroll', () => {
+            document.getElementById('mainHeader').classList.toggle('scrolled', window.scrollY > 100);
+        });
+
+        // ── Smooth scroll ────────────────────────────────────────────────────
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                const id = a.getAttribute('href');
+                if (id === '#') return;
+                const el = document.querySelector(id);
+                if (el) window.scrollTo({ top: el.offsetTop - 100, behavior: 'smooth' });
+            });
+        });
+
+        // ── Package Tabs ──────────────────────────────────────────────────────
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // ── Contact Form → WhatsApp ───────────────────────────────────────────
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name    = document.getElementById('name').value.trim();
+            const phone   = document.getElementById('phone').value.trim();
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !phone || !service) {
+                toast('⚠️ Please fill all required fields.');
+                return;
+            }
+
+            const waMsg =
+`*New Legal Enquiry from JustLegal Website*
+
+👤 *Name:* ${name}
+📞 *Phone:* ${phone}
+⚖️ *Service Required:* ${service}
+📝 *Message:* ${message || 'Not specified'}
+
+_Please contact this client at the earliest._`;
+
+            sendWhatsApp('', waMsg);
+            this.reset();
+            toast('✅ Enquiry sent to WhatsApp! We\'ll contact you within 30 minutes.');
+        });
+
+        // ── Lawyers Data (static + API fallback) ─────────────────────────────
+        const LAWYERS = [
+            {
+                id: 'l1',
+                name: 'Adv. Rohit Desai',
+                title: 'Senior Advocate',
+                spec: 'Property & Real-Estate Law',
+                loc: 'Pune',
+                exp: 15,
+                rating: 4.9,
+                reviews_count: 112,
+                price: 4999,
+                badges: ['500+ Cases', '15 Yrs Exp', 'Top Rated'],
+                bio: 'Senior property law advocate with 15+ years of focused practice in Pune. Specializes in title search, sale deed drafting, and SRO assistance. Has handled 500+ successful property transactions for buyers and sellers alike.',
+                packages: [
+                    { name: 'Complete Buyer Assist', price: 14999, desc: 'End-to-end property legal support', features: ['Title search report', 'Document scrutiny', 'Govt approvals check', 'Sale agreement drafting', 'Sale deed drafting', 'SRO assistance', '3 months support'] },
+                    { name: 'Due Diligence Package', price: 7999, desc: 'Thorough pre-purchase verification', features: ['Title search report', 'Document scrutiny', 'Risk assessment', 'Legal opinion report', '15 days support'] },
+                    { name: 'Registration Package', price: 4999, desc: 'For property registration stage', features: ['Sale agreement drafting', 'Sale deed drafting', 'SRO assistance', 'Stamp duty guidance'] },
+                ],
+                reviews: [
+                    { name: 'Vikram S.', rating: 5, comment: 'Excellent! Found a critical encumbrance issue that saved us from a bad deal. Highly recommend.', pkg: 'Complete Buyer Assist', verified: true, date: new Date(Date.now() - 86400000*5) },
+                    { name: 'Meena R.', rating: 5, comment: 'Very professional and thorough. The title search report was detailed and easy to understand.', pkg: 'Due Diligence Package', verified: true, date: new Date(Date.now() - 86400000*12) },
+                    { name: 'Suresh K.', rating: 4, comment: 'Good service, helped us understand all legal aspects of the property.', pkg: 'Registration Package', verified: false, date: new Date(Date.now() - 86400000*20) },
+                ]
+            },
+            {
+                id: 'l2',
+                name: 'Adv. Priya Kulkarni',
+                title: 'Property Law Specialist',
+                spec: 'Residential & RERA Compliance',
+                loc: 'Pune',
+                exp: 10,
+                rating: 4.8,
+                reviews_count: 74,
+                price: 3999,
+                badges: ['RERA Expert', 'NRI Specialist', '10 Yrs Exp'],
+                bio: 'Expert in RERA compliance and NRI property transactions. Priya has helped hundreds of home buyers navigate complex builder agreements, ensuring full legal protection and transparent documentation.',
+                packages: [
+                    { name: 'Complete Buyer Assist', price: 12999, desc: 'Full legal support including RERA checks', features: ['Title search', 'RERA compliance check', 'Builder agreement review', 'Sale deed drafting', 'Registration support'] },
+                    { name: 'Due Diligence Package', price: 5999, desc: 'Verification with RERA focus', features: ['RERA verification', 'Title search', 'Document scrutiny', 'Written report'] },
+                    { name: 'Early Consultation', price: 1499, desc: 'Initial guidance for shortlisting', features: ['45-min consultation', 'Property shortlisting guidance', 'Loan query support'] },
+                ],
+                reviews: [
+                    { name: 'Anita M.', rating: 5, comment: 'Priya helped us get multiple corrections in our builder agreement. Extremely knowledgeable!', pkg: 'Complete Buyer Assist', verified: true, date: new Date(Date.now() - 86400000*3) },
+                    { name: 'Karthik B.', rating: 5, comment: 'As an NRI buyer, Priya made the whole process stress-free. Would recommend for sure.', pkg: 'Due Diligence Package', verified: true, date: new Date(Date.now() - 86400000*18) },
+                ]
+            },
+            {
+                id: 'l3',
+                name: 'Adv. Sandeep Joshi',
+                title: 'Legal Documentation Expert',
+                spec: 'Corporate & Property Law',
+                loc: 'Pune',
+                exp: 12,
+                rating: 4.7,
+                reviews_count: 89,
+                price: 4499,
+                badges: ['Corporate Expert', 'Trademark Reg.', '12 Yrs Exp'],
+                bio: 'Dual expertise in corporate and property law. Sandeep handles trademark registrations, company formations, and complex property transactions. Known for meticulous documentation and fast turnaround.',
+                packages: [
+                    { name: 'Complete Buyer Assist', price: 13999, desc: 'Complete property purchase legal support', features: ['Title search', 'Document scrutiny', 'Sale agreement', 'Sale deed', 'SRO assistance'] },
+                    { name: 'Trademark Registration', price: 5999, desc: 'Full trademark filing and follow-up', features: ['Trademark search', 'Application filing', 'Class selection', 'Follow-up & tracking'] },
+                    { name: 'Due Diligence Package', price: 6999, desc: 'Detailed verification package', features: ['Title search', 'Document scrutiny', 'EC verification', 'Written legal opinion'] },
+                ],
+                reviews: [
+                    { name: 'Padma V.', rating: 5, comment: 'Sandeep handled our trademark registration seamlessly. Quick and professional.', pkg: 'Trademark Registration', verified: true, date: new Date(Date.now() - 86400000*7) },
+                    { name: 'Ravi T.', rating: 4, comment: 'Good property documentation support. Clear explanations throughout the process.', pkg: 'Complete Buyer Assist', verified: false, date: new Date(Date.now() - 86400000*25) },
+                ]
+            }
+        ];
+
+        function renderLawyers() {
+            const grid = document.getElementById('lawyers-grid');
+            grid.innerHTML = LAWYERS.map(l => `
+                <div class="lawyer-card">
+                    <div class="lawyer-card-top">
+                        <div class="lawyer-avatar-wrap">${l.name.split(' ').pop().charAt(0)}</div>
+                        <div class="lawyer-name">${l.name}</div>
+                        <div class="lawyer-title">${l.title}</div>
+                        <div class="lawyer-loc"><i class="fas fa-map-marker-alt" style="color:var(--primary);font-size:11px;"></i> ${l.loc} · ${l.exp} yrs experience</div>
+                        <div class="lawyer-stars">
+                            ${renderStars(l.rating, 18)}
+                            <span class="lawyer-rating-num">${l.rating}</span>
+                            <span class="lawyer-rating-cnt">(${l.reviews_count} reviews)</span>
+                        </div>
+                        <div class="lawyer-badges-row">
+                            ${l.badges.map(b => `<span class="lawyer-badge-pill">🏅 ${b}</span>`).join('')}
+                        </div>
+                        <p class="lawyer-bio-text">${l.bio}</p>
+                    </div>
+                    <div class="lawyer-card-bottom">
+                        <div class="lawyer-from">Starting from<strong>${fmtPrice(l.price)}</strong></div>
+                        <button class="btn-view-lawyer" onclick="openLawyerModal('${l.id}')">View & Book →</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ── Lawyer Modal ──────────────────────────────────────────────────────
+        function openLawyerModal(id) {
+            const l = LAWYERS.find(x => x.id === id);
+            if (!l) return;
+            currentLawyer = l;
+            selectedPkg = null;
+
+            document.getElementById('mAvatar').textContent = l.name.split(' ').pop().charAt(0);
+            document.getElementById('mName').textContent = l.name;
+            document.getElementById('mSub').textContent = `${l.title} · ${l.spec} · ${l.loc}`;
+            document.getElementById('mStars').innerHTML = renderStars(l.rating, 15) +
+                `<span style="color:white;font-weight:700;font-size:0.9rem;margin-left:5px;">${l.rating}</span>
+                 <span style="color:rgba(255,255,255,0.7);font-size:0.8rem;">(${l.reviews_count} reviews)</span>`;
+            document.getElementById('mBio').textContent = l.bio;
+
+            // packages
+            document.getElementById('mPkgs').innerHTML = l.packages.map((p, i) => `
+                <div class="pkg-item" id="pkg${i}" onclick="selectPkg(${i})">
+                    <div class="pkg-item-header">
+                        <span class="pkg-item-name">${p.name}</span>
+                        <span class="pkg-item-price">${fmtPrice(p.price)}</span>
+                    </div>
+                    <div class="pkg-item-desc">${p.desc}</div>
+                    <ul class="pkg-item-feats">${p.features.map(f=>`<li>${f}</li>`).join('')}</ul>
+                </div>
+            `).join('');
+
+            const btn = document.getElementById('btnBuyNow');
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-lock"></i> Buy Now — Select a Package First';
+
+            renderModalReviews(l);
+            document.getElementById('lawyerModal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLawyerModal() {
+            document.getElementById('lawyerModal').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        function selectPkg(i) {
+            selectedPkg = currentLawyer.packages[i];
+            document.querySelectorAll('.pkg-item').forEach(el => el.classList.remove('selected'));
+            document.getElementById(`pkg${i}`).classList.add('selected');
+            const btn = document.getElementById('btnBuyNow');
+            btn.disabled = false;
+            btn.innerHTML = `<i class="fas fa-lock"></i> Buy Now — ${selectedPkg.name} · ${fmtPrice(selectedPkg.price)}`;
+        }
+
+        function onBuyNow() {
+            if (!selectedPkg) return;
+            openPayModal(selectedPkg.name, selectedPkg.price);
+        }
+
+        // ── Reviews ───────────────────────────────────────────────────────────
+        function renderModalReviews(l) {
+            const container = document.getElementById('mReviews');
+            const reviewsHtml = l.reviews.map(r => `
+                <div class="review-item">
+                    <div class="review-item-head">
+                        <div class="review-item-name">
+                            ${r.name}
+                            ${r.verified ? '<span class="verified-badge">✓ Verified</span>' : ''}
+                        </div>
+                        <div style="display:flex;align-items:center;gap:8px;">
+                            <div class="review-stars-sm">${renderStars(r.rating, 13)}</div>
+                            <span style="font-size:0.75rem;color:var(--gray);">${timeAgo(r.date)}</span>
+                        </div>
+                    </div>
+                    ${r.pkg ? `<div class="review-item-pkg">📦 ${r.pkg}</div>` : ''}
+                    <div class="review-item-text">${r.comment}</div>
+                </div>
+            `).join('');
+
+            container.innerHTML = `
+                <div style="font-size:1.1rem;font-weight:700;margin-bottom:15px;padding-top:20px;border-top:1px solid #f0f0f0;">
+                    Client Reviews (${l.reviews.length})
+                </div>
+                ${reviewsHtml}
+                <button class="btn-write-review" onclick="showReviewForm()">✏️ Write a Review</button>
+                <div id="reviewFormBox"></div>
+            `;
+        }
+
+        function showReviewForm() {
+            reviewRating = 0;
+            document.getElementById('reviewFormBox').innerHTML = `
+                <div class="review-form-box">
+                    <div style="font-weight:600;margin-bottom:10px;">Your Rating</div>
+                    <div class="star-input" id="starInput">
+                        ${[1,2,3,4,5].map(n => `<button data-v="${n}" onclick="setReviewRating(${n})">★</button>`).join('')}
+                    </div>
+                    <div class="form-group" style="margin-bottom:12px;">
+                        <input type="text" id="rvName" class="form-control" placeholder="Your name *" style="padding:12px 16px;">
+                    </div>
+                    <div class="form-group" style="margin-bottom:12px;">
+                        <textarea id="rvComment" class="form-control" placeholder="Share your experience..." style="min-height:90px;"></textarea>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%;padding:14px 20px;font-size:1rem;" onclick="submitReview()">
+                        <i class="fas fa-paper-plane"></i> Submit Review
+                    </button>
+                </div>`;
+        }
+
+        function setReviewRating(val) {
+            reviewRating = val;
+            document.querySelectorAll('#starInput button').forEach(b => {
+                b.classList.toggle('lit', parseInt(b.dataset.v) <= val);
+            });
+        }
+
+        function submitReview() {
+            const name = document.getElementById('rvName').value.trim();
+            const comment = document.getElementById('rvComment').value.trim();
+            if (!name) { toast('⚠️ Please enter your name.'); return; }
+            if (!reviewRating) { toast('⚠️ Please select a star rating.'); return; }
+
+            // Add to local data + re-render
+            currentLawyer.reviews.unshift({ name, rating: reviewRating, comment: comment || 'Good service!', pkg: selectedPkg ? selectedPkg.name : '', verified: false, date: new Date() });
+            currentLawyer.reviews_count++;
+            renderModalReviews(currentLawyer);
+            toast('✅ Review submitted! Thank you for your feedback.');
+        }
+
+        // ── Payment ───────────────────────────────────────────────────────────
+        function openPayModal(pkgName, price) {
+            document.getElementById('payDesc').textContent = pkgName;
+            document.getElementById('payAmount').innerHTML = `${fmtPrice(price)}<sub> / one-time</sub>`;
+            document.getElementById('payOverlay').classList.add('open');
+        }
+
+        function closePayOverlay() {
+            document.getElementById('payOverlay').classList.remove('open');
+        }
+
+        function goToRazorpay() {
+            closePayOverlay();
+            toast('Redirecting to secure payment…');
+            setTimeout(() => window.open(RAZORPAY_LINK, '_blank'), 700);
+        }
+
+        // Close modals on overlay click
+        document.getElementById('lawyerModal').addEventListener('click', e => { if (e.target === e.currentTarget) closeLawyerModal(); });
+        document.getElementById('payOverlay').addEventListener('click', e => { if (e.target === e.currentTarget) closePayOverlay(); });
+
+        // ── Init ──────────────────────────────────────────────────────────────
+        renderLawyers();
+
+        // Scroll animations
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.feature-card, .package-card, .service-card, .lawyer-card, .contact-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
